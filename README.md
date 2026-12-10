@@ -13,4 +13,4 @@ Estudio 2º de Desarrollo de Aplicaciones Web en el IES La Mar de Xàbia. Vivo e
 
 **Me interesan** DevOps y la seguridad, también la de las aplicaciones que usan IA.
 
-[LinkedIn](https://www.linkedin.com/in/joan-frasquet-noguera-87078a441/) o joanfrasquetnoguera07@gmail.com
+[Mi web](https://joanfrasquet.vercel.app), [LinkedIn](https://www.linkedin.com/in/joan-frasquet-noguera-87078a441/) o joanfrasquetnoguera07@gmail.com
