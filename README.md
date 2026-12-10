@@ -1,6 +1,6 @@
 # Joan Frasquet Noguera
 
-Estudio 2º de Desarrollo de Aplicaciones Web en el IES La Mar de Xàbia. Vivo en Benidoleig y busco sitio para hacer las prácticas.
+Estudio 2º de Desarrollo de Aplicaciones Web en el IES La Mar de Xàbia. Vivo en Benidoleig.
 
 **Proyectos**
 
