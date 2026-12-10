@@ -1,20 +1,16 @@
-# Hi, I'm Joan 👋
+# Joan Frasquet Noguera
 
-Web Application Development (DAW) student from Spain, building my way towards **DevOps and ML Security (MLSecOps)**.
+Estudio 2º de Desarrollo de Aplicaciones Web en el IES La Mar de Xàbia. Vivo en Benidoleig y busco sitio para hacer las prácticas.
 
-### 🔭 What I'm working on
-- **Supermarket DevSecOps**: Spring Boot + React app with a CI/CD pipeline that tests, scans and ships every commit
-- Next: deploying ML models securely (MLOps + model security)
+**Proyectos**
 
-### 🛠️ Tech stack
-**Languages:** Java · JavaScript/TypeScript · Python · SQL  
-**Web:** Spring Boot · React · HTML/CSS  
-**DevOps:** Docker · GitHub Actions · Linux  
-**Security:** OWASP Top 10 · CodeQL · Semgrep · Trivy
-### 🧠 Interested in:
-How LLMs can help defend systems, and how to secure LLM apps themselves (OWASP Top 10 for LLMs)
-### 🌱 Currently learning
-Kubernetes · Cloud (AWS/GCP) · Machine Learning · German 🇩🇪
+- [Pase de embarque](https://github.com/joanfrasquet/pase-embarque): pases con QR firmado y control en la puerta. Java y Spring Boot.
+- [Plano de sala](https://github.com/joanfrasquet/plano-de-sala): las mesas de un restaurante vistas desde arriba. JavaScript sin librerías.
+- [Supermarket DevSecOps](https://github.com/joanfrasquet/supermarket-devsecops): pedidos y stock, con escáneres de seguridad en cada push. Java, Spring Boot y PostgreSQL.
+- [JoanBlocks](https://github.com/JoanFras/lithos): un puzle de bloques para Windows y Mac. Godot.
 
-### 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/TU-USUARIO) · Open to internships and junior roles
+**Trabajo con** Java, PHP, JavaScript, SQL, HTML y CSS, Git, Docker, Linux, Apache y AWS.
+
+**Me interesan** DevOps y la seguridad, también la de las aplicaciones que usan IA.
+
+[LinkedIn](https://www.linkedin.com/in/joan-frasquet-noguera-87078a441/) o joanfrasquetnoguera07@gmail.com
