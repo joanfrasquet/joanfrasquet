@@ -9,7 +9,7 @@ Estudio 2º de Desarrollo de Aplicaciones Web en el IES La Mar de Xàbia. Vivo e
 - [Supermarket DevSecOps](https://github.com/joanfrasquet/supermarket-devsecops): pedidos y stock, con escáneres de seguridad en cada push. Java, Spring Boot y PostgreSQL.
 - [JoanBlocks](https://github.com/JoanFras/lithos): un puzle de bloques para Windows y Mac. Godot.
 
-**Trabajo con** Java, PHP, JavaScript, SQL, HTML y CSS, Git, Docker, Linux, Apache y AWS.
+**Trabajo con** Java, PHP, JavaScript, SQL, HTML y CSS, Git, Linux y Apache. Estoy aprendiendo Spring Boot, Docker y AWS.
 
 **Me interesan** DevOps y la seguridad, también la de las aplicaciones que usan IA.
 
