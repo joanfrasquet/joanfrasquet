@@ -4,10 +4,12 @@ Estudio 2º de Desarrollo de Aplicaciones Web en el IES La Mar de Xàbia. Vivo e
 
 **Proyectos**
 
-- [Pase de embarque](https://github.com/joanfrasquet/pase-embarque): pases con QR firmado y control en la puerta. Java y Spring Boot.
-- [Plano de sala](https://github.com/joanfrasquet/plano-de-sala): las mesas de un restaurante vistas desde arriba. JavaScript sin librerías.
-- [Supermarket DevSecOps](https://github.com/joanfrasquet/supermarket-devsecops): pedidos y stock, con escáneres de seguridad en cada push. Java, Spring Boot y PostgreSQL.
-- [JoanBlocks](https://github.com/JoanFras/lithos): un puzle de bloques para Windows y Mac. Godot.
+- Campus La Mar: la web de un instituto, con matrículas, horarios, aulas y avisos. En un equipo de tres. PHP y MySQL.
+- Olimpo: las reservas de un gimnasio. PHP, MySQL y PDO.
+- TakeCar: alquiler de coches, con zona de cliente y de administrador. JavaScript sin frameworks.
+- [ComuPoint](https://comupoint.sassyflame17.chatgpt.site): debates por texto o por voz entre personas que piensan distinto. Next.js, TypeScript y Supabase.
+
+Los puedes ver en [mi web](https://joanfrasquet.vercel.app/#proyectos).
 
 **Trabajo con** Java, PHP, JavaScript, SQL, HTML y CSS, Git, Linux y Apache. Estoy aprendiendo Spring Boot, Docker y AWS.
 
